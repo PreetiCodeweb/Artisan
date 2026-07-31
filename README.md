@@ -44,6 +44,83 @@ changed, so nothing on the frontend needed to change either.
 
 ---
 
+# 📸 Project Preview
+
+## 🏠 Landing Page
+
+The homepage introduces visitors to the gallery with a premium, handcrafted aesthetic, highlighting featured artworks and encouraging collectors to explore.
+
+<p align="center">
+  <img src="./public/images/image1.png" width="100%" alt="Landing Page">
+</p>
+
+---
+
+## 🖼️ Gallery
+
+Browse original acrylic paintings and pencil sketches with category filters, artwork status, and detailed artwork pages.
+
+<p align="center">
+  <img src="./public/images/image2.png" width="100%" alt="Gallery">
+</p>
+
+<p align="center">
+  <img src="./public/images/image3.png" width="100%" alt="Gallery Grid">
+</p>
+
+---
+
+## 🎨 Commission Page
+
+Visitors can request custom artwork by providing their preferred artwork type, size, budget, deadline, and reference details.
+
+<p align="center">
+  <img src="./public/images/image4.png" width="100%" alt="Commission">
+</p>
+
+---
+
+## 👩‍🎨 About the Artist
+
+A dedicated artist profile showcasing experience, artistic philosophy, achievements, and personal introduction.
+
+<p align="center">
+  <img src="./public/images/image5.png" width="100%" alt="About">
+</p>
+
+---
+
+## 📬 Contact
+
+A clean contact page allowing collectors to reach out directly via form, email, Instagram, or WhatsApp.
+
+<p align="center">
+  <img src="./public/images/image6.png" width="100%" alt="Contact">
+</p>
+
+---
+
+## 🔒 Admin Dashboard
+
+A secure admin panel for managing the entire gallery.
+
+Features include:
+
+- Add new artworks
+- Edit artwork information
+- Upload images
+- Mark artworks as Available / Sold / Reserved
+- Feature artworks on the homepage
+- Manage commission requests
+- View customer orders
+- Read contact messages
+
+<p align="center">
+  <img src="./public/images/image7.png" width="100%" alt="Admin Dashboard">
+</p>
+
+---
+
 ## 2. Running it locally
 
 Requires [Node.js](https://nodejs.org) 18 or newer.
