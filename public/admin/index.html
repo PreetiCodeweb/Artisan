@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Preeti Sasmal Art</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin-body">
+
+<!-- LOGIN -->
+<div class="admin-login" id="adminLogin">
+  <div class="admin-login-box">
+    <div class="logo">Preeti Sasmal<span class="dot">.</span></div>
+    <p>Admin Dashboard</p>
+    <form id="loginForm">
+      <div class="admin-error" id="adminError"></div>
+      <input type="password" id="loginPassword" placeholder="Admin password" required autocomplete="current-password">
+      <button type="submit" class="btn solid">Log In</button>
+    </form>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="admin-shell" id="adminShell">
+  <div class="admin-header">
+    <div class="logo">Preeti Sasmal<span class="dot">.</span> <span style="font-family:'Jost'; font-size:0.7rem; color:var(--ink-dim); letter-spacing:0.1em; text-transform:uppercase;">Admin</span></div>
+    <div style="display:flex; gap:1rem; align-items:center;">
+      <a href="/index.html" target="_blank" class="btn ghost" style="padding:0.6rem 1.2rem;">View Site</a>
+      <button id="logoutBtn" class="btn ghost" style="padding:0.6rem 1.2rem; cursor:pointer;">Log Out</button>
+    </div>
+  </div>
+
+  <div class="admin-tabs">
+    <button class="active" data-panel="panel-artworks">Artworks</button>
+    <button data-panel="panel-commissions">Commissions</button>
+    <button data-panel="panel-orders">Orders</button>
+    <button data-panel="panel-messages">Messages</button>
+  </div>
+
+  <!-- ARTWORKS -->
+  <div class="admin-panel active" id="panel-artworks">
+    <div class="stat-cards">
+      <div class="stat-card"><div class="num" id="statTotal">–</div><div class="lbl">Total Artworks</div></div>
+      <div class="stat-card"><div class="num" id="statAvailable">–</div><div class="lbl">Available</div></div>
+      <div class="stat-card"><div class="num" id="statSold">–</div><div class="lbl">Sold</div></div>
+      <div class="stat-card"><div class="num" id="statFeatured">–</div><div class="lbl">Featured</div></div>
+    </div>
+    <div class="admin-toolbar">
+      <h3 style="font-size:1.3rem;">All Artworks</h3>
+      <button id="addArtworkBtn" class="btn solid" style="cursor:pointer;">+ Add Artwork</button>
+    </div>
+    <table class="admin-table">
+      <thead>
+        <tr><th>Image</th><th>Title</th><th>Price</th><th>Status</th><th>Featured</th><th>Added</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="artworksTbody"></tbody>
+    </table>
+  </div>
+
+  <!-- COMMISSIONS -->
+  <div class="admin-panel" id="panel-commissions">
+    <h3 style="font-size:1.3rem; margin-bottom:1.4rem;">Commission Requests</h3>
+    <div id="commissionsList"></div>
+  </div>
+
+  <!-- ORDERS -->
+  <div class="admin-panel" id="panel-orders">
+    <h3 style="font-size:1.3rem; margin-bottom:1.4rem;">Orders</h3>
+    <div id="ordersList"></div>
+  </div>
+
+  <!-- MESSAGES -->
+  <div class="admin-panel" id="panel-messages">
+    <h3 style="font-size:1.3rem; margin-bottom:1.4rem;">Contact Messages</h3>
+    <div id="messagesList"></div>
+  </div>
+</div>
+
+<!-- ADD/EDIT ARTWORK MODAL -->
+<div class="modal-overlay" id="artworkModal">
+  <div class="modal-box">
+    <h3 id="modalTitle">Add Artwork</h3>
+    <form id="artworkForm">
+      <label for="f-title">Title</label>
+      <input type="text" id="f-title" name="title" required>
+
+      <label for="f-category">Category</label>
+      <select id="f-category" name="category" required>
+        <option value="Acrylic">Acrylic</option>
+        <option value="Pencil Sketch">Pencil Sketch</option>
+      </select>
+
+      <label for="f-medium">Medium</label>
+      <input type="text" id="f-medium" name="medium" placeholder="e.g. Acrylic on Canvas" required>
+
+      <label for="f-dimensions">Dimensions</label>
+      <input type="text" id="f-dimensions" name="dimensions" placeholder="e.g. 16 x 20 in">
+
+      <label for="f-year">Year</label>
+      <input type="number" id="f-year" name="year" placeholder="2026">
+
+      <label for="f-price">Price (₹)</label>
+      <input type="number" id="f-price" name="price" required>
+
+      <label for="f-status">Status</label>
+      <select id="f-status" name="status">
+        <option value="available">Available</option>
+        <option value="sold">Sold</option>
+        <option value="commission">Commission Available</option>
+      </select>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="f-featured" name="featured">
+        <label for="f-featured" style="margin:0;">Feature on Homepage</label>
+      </div>
+
+      <label for="f-description">Description</label>
+      <textarea id="f-description" name="description" rows="3"></textarea>
+
+      <label for="f-images">Images (upload new to replace existing — first image is the cover)</label>
+      <input type="file" id="f-images" name="images" accept="image/png, image/jpeg, image/webp" multiple>
+
+      <div class="modal-actions">
+        <button type="button" id="modalCancelBtn" class="btn ghost">Cancel</button>
+        <button type="submit" id="modalSaveBtn" class="btn solid">Save Artwork</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

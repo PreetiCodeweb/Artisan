@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artwork — Preeti Sasmal Art</title>
+<meta name="description" content="View artwork details, pricing, and purchase options.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="logo">Preeti Sasmal<span class="dot">.</span></div>
+  <nav class="links">
+    <a href="/index.html">Home</a>
+    <a href="/gallery.html">Gallery</a>
+    <a href="/commission.html">Commission</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a class="icon-btn" href="https://www.instagram.com/sasmal_preeti/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+    </a>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="close" id="closeNav" aria-label="Close menu">&times;</button>
+  <a href="/index.html">Home</a>
+  <a href="/gallery.html">Gallery</a>
+  <a href="/commission.html">Commission</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</div>
+
+<nav class="breadcrumb">
+  <a href="/index.html">Home</a> &nbsp;/&nbsp; <a href="/gallery.html">Gallery</a> &nbsp;/&nbsp; <span id="breadcrumbTitle">Loading…</span>
+</nav>
+
+<section class="artwork-detail">
+  <div class="wrap" id="artworkRoot">
+    <p class="empty-state">Loading artwork…</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Get in Touch</span>
+        <h2>Let's find you<br>the right piece.</h2>
+        <p>Whether it's a question about a painting, shipping, or a custom commission — reach out directly and I'll get back to you personally.</p>
+        <div class="contact-links">
+          <a href="mailto:sasmalpreeti@gmail.com">✉ sasmalpreeti@gmail.com</a>
+          <a href="https://instagram.com/sasmal_preeti/" target="_blank" rel="noopener">◎ @sasmal_preeti on Instagram</a>
+          <a href="https://wa.me/918777518526" target="_blank" rel="noopener">☎ Message on WhatsApp</a>
+        </div>
+      </div>
+      <form class="footer-form" id="quickEnquiryForm">
+        <span class="eyebrow">Quick Enquiry</span>
+        <h3>Ask about a piece</h3>
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea rows="3" name="message" placeholder="Which artwork are you interested in?"></textarea>
+        <button type="submit" class="btn solid" style="width:100%; justify-content:center;">Send Message</button>
+      </form>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Preeti Sasmal. All artworks original and hand-painted.</span>
+      <div class="socials">
+        <a href="https://instagram.com/sasmal_preeti/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/918777518526" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:sasmalpreeti@gmail.com">Email</a>
+        <a href="/policies.html">Policies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-overlay" id="checkoutModal">
+  <div class="modal-box">
+    <h3 id="checkoutModalTitle">Complete Your Order</h3>
+    <form id="checkoutForm">
+      <label for="co-name">Full Name</label>
+      <input type="text" id="co-name" name="name" required>
+
+      <label for="co-email">Email</label>
+      <input type="email" id="co-email" name="email" required>
+
+      <label for="co-phone">Phone Number</label>
+      <input type="tel" id="co-phone" name="phone" placeholder="+91 98765 43210" required>
+
+      <label for="co-address">Shipping Address</label>
+      <textarea id="co-address" name="address" rows="3" required></textarea>
+
+      <label>Payment Method</label>
+      <div class="checkbox-row" style="flex-direction:column; align-items:flex-start; gap:0.6rem;">
+        <label style="display:flex; align-items:center; gap:0.5rem; text-transform:none; font-size:0.95rem; color:var(--ink);">
+          <input type="radio" name="paymentMethod" value="online" checked style="width:auto;"> Pay Online (Card / UPI / Netbanking)
+        </label>
+        <label style="display:flex; align-items:center; gap:0.5rem; text-transform:none; font-size:0.95rem; color:var(--ink);">
+          <input type="radio" name="paymentMethod" value="cod" style="width:auto;"> Cash on Delivery
+        </label>
+      </div>
+
+      <div id="checkoutError" class="admin-error"></div>
+
+      <div style="display:flex; gap:0.8rem; margin-top:1.4rem;">
+        <button type="button" class="btn ghost" id="checkoutCancelBtn">Cancel</button>
+        <button type="submit" class="btn solid" id="checkoutSubmitBtn">Continue</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+<script src="js/artwork.js"></script>
+
+</body>
+</html>

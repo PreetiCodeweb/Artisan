@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commission a Piece — Preeti Sasmal Art</title>
+<meta name="description" content="Commission a custom acrylic painting or pencil sketch from artist Preeti Sasmal, made to your size, story, and budget.">
+<link rel="canonical" href="https://www.preetisasmalart.com/commission.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="logo">Preeti Sasmal<span class="dot">.</span></div>
+  <nav class="links">
+    <a href="/index.html">Home</a>
+    <a href="/gallery.html">Gallery</a>
+    <a href="/commission.html">Commission</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a class="icon-btn" href="https://www.instagram.com/sasmal_preeti/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+    </a>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="close" id="closeNav" aria-label="Close menu">&times;</button>
+  <a href="/index.html">Home</a>
+  <a href="/gallery.html">Gallery</a>
+  <a href="/commission.html">Commission</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</div>
+
+<section class="commission-hero">
+  <div class="wrap">
+    <span class="eyebrow">Custom Work</span>
+    <h1>Commission a piece made just for you.</h1>
+    <p>Share a few details below and I'll follow up personally within 24 hours with pricing and timeline.</p>
+
+    <form class="commission-form" id="commissionForm">
+      <div class="form-row">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div>
+          <label for="artworkType">Artwork Type</label>
+          <select id="artworkType" name="artworkType" required>
+            <option value="">Select…</option>
+            <option value="Acrylic">Acrylic</option>
+            <option value="Pencil Sketch">Pencil Sketch</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label for="preferredSize">Preferred Size</label>
+          <input type="text" id="preferredSize" name="preferredSize" placeholder="e.g. 16 x 20 in">
+        </div>
+        <div>
+          <label for="budget">Budget</label>
+          <input type="text" id="budget" name="budget" placeholder="e.g. ₹15,000 – ₹20,000">
+        </div>
+      </div>
+      <div>
+        <label for="deadline">Deadline (if any)</label>
+        <input type="text" id="deadline" name="deadline" placeholder="e.g. Within 4 weeks">
+      </div>
+      <div class="file-field">
+        <label for="referenceImage">Reference Image (optional)</label>
+        <input type="file" id="referenceImage" name="referenceImage" accept="image/png, image/jpeg, image/webp">
+      </div>
+      <div>
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Tell me about the piece you have in mind…"></textarea>
+      </div>
+      <button type="submit" class="btn solid" style="width:100%; justify-content:center;">Submit Request</button>
+    </form>
+
+    <div class="form-success" id="commissionSuccess">
+      <h3>Request Received</h3>
+      <p>Thank you for your request. I will contact you within 24 hours.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-bottom" style="margin-top:2rem;">
+      <span>© 2026 Preeti Sasmal. All artworks original and hand-painted.</span>
+      <div class="socials">
+        <a href="https://instagram.com/sasmal_preeti/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/918777518526" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:sasmalpreeti@gmail.com">Email</a>
+        <a href="/policies.html">Policies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/commission.js"></script>
+
+</body>
+</html>

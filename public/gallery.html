@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Preeti Sasmal Art</title>
+<meta name="description" content="Browse original acrylic paintings and pencil sketches by Preeti Sasmal. Filter by medium or availability.">
+<link rel="canonical" href="https://www.preetisasmalart.com/gallery.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="logo">Preeti Sasmal<span class="dot">.</span></div>
+  <nav class="links">
+    <a href="/index.html">Home</a>
+    <a href="/gallery.html">Gallery</a>
+    <a href="/commission.html">Commission</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a class="icon-btn" href="https://www.instagram.com/sasmal_preeti/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+    </a>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="close" id="closeNav" aria-label="Close menu">&times;</button>
+  <a href="/index.html">Home</a>
+  <a href="/gallery.html">Gallery</a>
+  <a href="/commission.html">Commission</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">The Collection</span>
+    <h1>Available to Collect</h1>
+    <p>Each piece is one of a kind, hand-painted or hand-drawn. Tap any artwork for full details, or "Enquire" to ask about a piece directly.</p>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="filter-row">
+      <button class="filter-pill active" data-filter="All">All</button>
+      <button class="filter-pill" data-filter="Acrylic">Acrylic</button>
+      <button class="filter-pill" data-filter="Pencil Sketch">Pencil Sketch</button>
+      <button class="filter-pill" data-filter="Available">Available</button>
+      <button class="filter-pill" data-filter="Sold">Sold</button>
+    </div>
+
+    <div class="masonry" id="galleryGrid">
+      <p class="empty-state">Loading artworks…</p>
+    </div>
+
+    <div class="band">
+      <div>
+        <h3>Want something one of a kind?</h3>
+        <p>Commission a custom piece, made to your size, palette, and story.</p>
+      </div>
+      <a class="btn solid" href="/commission.html">Request a Commission</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Get in Touch</span>
+        <h2>Let's find you<br>the right piece.</h2>
+        <p>Whether it's a question about a painting, shipping, or a custom commission — reach out directly and I'll get back to you personally.</p>
+        <div class="contact-links">
+          <a href="mailto:sasmalpreeti@gmail.com">✉ sasmalpreeti@gmail.com</a>
+          <a href="https://instagram.com/sasmal_preeti/" target="_blank" rel="noopener">◎ @sasmal_preeti on Instagram</a>
+          <a href="https://wa.me/918777518526" target="_blank" rel="noopener">☎ Message on WhatsApp</a>
+        </div>
+      </div>
+      <form class="footer-form" id="quickEnquiryForm">
+        <span class="eyebrow">Quick Enquiry</span>
+        <h3>Ask about a piece</h3>
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea rows="3" name="message" placeholder="Which artwork are you interested in?"></textarea>
+        <button type="submit" class="btn solid" style="width:100%; justify-content:center;">Send Message</button>
+      </form>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Preeti Sasmal. All artworks original and hand-painted.</span>
+      <div class="socials">
+        <a href="https://instagram.com/sasmal_preeti/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/918777518526" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:sasmalpreeti@gmail.com">Email</a>
+        <a href="/policies.html">Policies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+
+</body>
+</html>

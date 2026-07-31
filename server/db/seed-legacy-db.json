@@ -1,0 +1,184 @@
+{
+  "artworks": [
+    {
+      "id": "aw-001",
+      "slug": "acrylic-still-life",
+      "title": "Acrylic Still Life",
+      "category": "Acrylic",
+      "medium": "Acrylic on Canvas",
+      "dimensions": "24 x 30 in",
+      "year": 2025,
+      "price": 24000,
+      "status": "available",
+      "featured": true,
+      "description": "A quiet still life study in acrylic, built up in warm, textured layers. Signed and hand-finished, ready to hang.",
+      "images": [
+        "/images/acrylic.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "aw-002",
+      "slug": "durga",
+      "title": "Durga",
+      "category": "Acrylic",
+      "medium": "Acrylic on Canvas",
+      "dimensions": "20 x 20 in",
+      "year": 2025,
+      "price": 16500,
+      "status": "available",
+      "featured": false,
+      "description": "A devotional acrylic study, painted with careful attention to colour and form.",
+      "images": [
+        "/images/durga.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-02-14T00:00:00.000Z"
+    },
+    {
+      "id": "aw-003",
+      "slug": "salvador-dali-study",
+      "title": "Salvador Dalí Study",
+      "category": "Acrylic",
+      "medium": "Acrylic on Paper",
+      "dimensions": "24 x 30 in",
+      "year": 2024,
+      "price": 32000,
+      "status": "sold",
+      "featured": false,
+      "description": "A surrealist-inspired study exploring dreamlike form and colour. Original sold — a similar commission can be created on request.",
+      "images": [
+        "/images/dali.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2024-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "aw-004",
+      "slug": "van-gogh-study",
+      "title": "Van Gogh Study",
+      "category": "Acrylic",
+      "medium": "Acrylic on Canvas",
+      "dimensions": "16 x 20 in",
+      "year": 2025,
+      "price": 15000,
+      "status": "available",
+      "featured": true,
+      "description": "A bold, expressive study inspired by post-impressionist brushwork and colour.",
+      "images": [
+        "/images/gogh.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-03-05T00:00:00.000Z"
+    },
+    {
+      "id": "aw-005",
+      "slug": "krishna",
+      "title": "Krishna",
+      "category": "Acrylic",
+      "medium": "Acrylic on Canvas",
+      "dimensions": "18 x 24 in",
+      "year": 2025,
+      "price": 20000,
+      "status": "available",
+      "featured": true,
+      "description": "A devotional portrait in acrylic, rendered with warm tones and delicate detail work.",
+      "images": [
+        "/images/krishna.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "id": "aw-006",
+      "slug": "pencil-still-life",
+      "title": "Pencil Still Life",
+      "category": "Pencil Sketch",
+      "medium": "Pencil on Paper",
+      "dimensions": "16 x 20 in",
+      "year": 2025,
+      "price": 15000,
+      "status": "available",
+      "featured": false,
+      "description": "A graphite still life focused on light, shadow, and fine tonal control.",
+      "images": [
+        "/images/still_life.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-05-01T00:00:00.000Z"
+    },
+    {
+      "id": "aw-007",
+      "slug": "architecture-study",
+      "title": "Architecture Study",
+      "category": "Pencil Sketch",
+      "medium": "Pencil on Paper",
+      "dimensions": "16 x 20 in",
+      "year": 2025,
+      "price": 15000,
+      "status": "available",
+      "featured": false,
+      "description": "A detailed architectural sketch rendered in graphite, capturing texture and depth in fine linework.",
+      "images": [
+        "/images/architecture.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-05-20T00:00:00.000Z"
+    },
+    {
+      "id": "aw-008",
+      "slug": "rembrandt-study",
+      "title": "Rembrandt Study",
+      "category": "Acrylic",
+      "medium": "Acrylic on Canvas",
+      "dimensions": "16 x 20 in",
+      "year": 2025,
+      "price": 15000,
+      "status": "available",
+      "featured": false,
+      "description": "A tonal study inspired by Rembrandt's use of light, painted in acrylic.",
+      "images": [
+        "/images/rembrandt.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "id": "aw-009",
+      "slug": "acrylic-candle",
+      "title": "Acrylic Candle",
+      "category": "Acrylic",
+      "medium": "Acrylic on Canvas",
+      "dimensions": "16 x 20 in",
+      "year": 2025,
+      "price": 15000,
+      "status": "available",
+      "featured": false,
+      "description": "A warm, atmospheric still life of a lit candle among lilies, rendered in soft acrylic tones.",
+      "images": [
+        "/images/candle.jpeg"
+      ],
+      "instagramUrl": "https://www.instagram.com/sasmal_preeti/",
+      "createdAt": "2025-06-15T00:00:00.000Z"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "cm-001",
+      "name": "kjshds",
+      "email": "sdbfhds@gmail.com",
+      "phone": "894758743678",
+      "artworkType": "Acrylic",
+      "preferredSize": "16x20",
+      "budget": "10000",
+      "deadline": "1 week",
+      "notes": "nawdjka",
+      "referenceImage": "/uploads/e88e23ca56ea76a73cb3e746be6381f6",
+      "status": "new",
+      "createdAt": "2026-07-23T08:05:15.156Z"
+    }
+  ],
+  "messages": [],
+  "orders": []
+}
